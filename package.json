@@ -26,7 +26,7 @@
     "test:integration": "if ls tests/integration/*.test.ts >/dev/null 2>&1; then node --import tsx --test --test-concurrency=1 'tests/integration/*.test.ts'; else echo 'no integration tests (set up a test DB + add tests/integration/*.test.ts)'; fi"
   },
   "dependencies": {
-    "@perryts/mysql": "^0.1.4",
+    "@perryts/mysql": "^0.1.8",
     "bcryptjs": "^3.0.2",
     "hono": "^4.12.25"
   },
